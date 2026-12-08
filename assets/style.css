@@ -478,6 +478,14 @@ h1 .h1-mal{display:block;margin-top:.5em;font-family:Commissioner,system-ui,sans
 .ryad img,.ryad video{display:block;width:100%;height:auto;border-radius:16px}
 .ryad figcaption{padding:6px 4px 0;font-size:13px;color:var(--mute)}
 @media(min-width:900px){.ryady{display:flex;gap:12px;align-items:flex-start}.ryad{display:contents}.ryad>figure,.ryad.odin>figure{flex:var(--r) 1 0}}
+/* 08.12 фото студии: на телефоне каждая группа .st-g свой ряд (один горизонтальный или два вертикальных), на ПК группы склеены в ряды .st-r */
+.studiya{margin-top:18px}
+.st-r{display:block}
+.st-g{display:flex;gap:8px;margin-bottom:8px;align-items:flex-start}
+.st-g>figure{flex:var(--r) 1 0;min-width:0;margin:0}
+.st-g img,.st-g video{display:block;width:100%;height:auto;border-radius:16px}
+.st-g figcaption{padding:6px 4px 0;font-size:13px;color:var(--mute)}
+@media(min-width:900px){.st-r{display:flex;gap:10px;margin-bottom:10px;align-items:flex-start}.st-g{display:contents}.st-g>figure{flex:var(--r) 1 0}}
 .studio{margin:0 0 10px;font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
 
 /* 19.11 веки: три техники в тёмном блоке, работы по техникам, «Важно» и подготовка к процедуре */
