@@ -590,3 +590,6 @@ html.lb-open,html.lb-open body{overflow:hidden}
 .ob-itog{background:var(--fill-p);border-radius:20px;padding:22px 20px;margin-top:28px}.ob-itog p{max-width:820px;margin-top:10px}
 /* 24.12 одиночный кадр уже квадрата на телефоне во всю ширину */
 @media(max-width:899px){.st-g>figure:only-child{flex-grow:1}}
+/* 24.12 обучение: обложка пособия и дипломы крупно рядом с текстом */
+.ob-pos{margin-top:24px}.ob-pos .kl-h{margin-top:0}#prepodavatel .ob-pos .spisok{grid-template-columns:1fr}
+@media(min-width:900px){.split.ob-pos{grid-template-columns:minmax(0,420px) 1fr;gap:44px}}
