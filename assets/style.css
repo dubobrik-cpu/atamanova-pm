@@ -588,3 +588,5 @@ html.lb-open,html.lb-open body{overflow:hidden}
 .box-ul li{border:1px solid rgba(214,178,116,.35);border-radius:12px;padding:10px 14px;color:#f4ebe5}
 @media(min-width:900px){.box-big{padding:34px 38px}.box-ul{grid-template-columns:repeat(3,1fr);gap:10px}.fakty{gap:12px}}
 .ob-itog{background:var(--fill-p);border-radius:20px;padding:22px 20px;margin-top:28px}.ob-itog p{max-width:820px;margin-top:10px}
+/* 24.12 одиночный кадр уже квадрата на телефоне во всю ширину */
+@media(max-width:899px){.st-g>figure:only-child{flex-grow:1}}
