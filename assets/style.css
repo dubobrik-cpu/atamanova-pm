@@ -593,3 +593,6 @@ html.lb-open,html.lb-open body{overflow:hidden}
 /* 24.12 обучение: обложка пособия и дипломы крупно рядом с текстом */
 .ob-pos{margin-top:24px}.ob-pos .kl-h{margin-top:0}#prepodavatel .ob-pos .spisok{grid-template-columns:1fr}
 @media(min-width:900px){.split.ob-pos{grid-template-columns:minmax(0,420px) 1fr;gap:44px}}
+/* 24.12 обучение: пигменты в блоке бокса, итог с кадром */
+.box-2 img{display:block;width:100%;height:auto;border-radius:16px;margin-top:16px}.box-2 p+p{margin-top:12px}
+@media(min-width:900px){.box-2{display:grid;grid-template-columns:1fr 380px;gap:36px;align-items:center}.box-2 img{margin:0}.ob-itog.split{padding:28px 30px;grid-template-columns:1fr 400px}}
