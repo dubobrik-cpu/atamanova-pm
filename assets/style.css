@@ -603,3 +603,13 @@ html.lb-open,html.lb-open body{overflow:hidden}
 .nabor figure{margin:0}.nabor img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
 .nabor .spisok{grid-column:1/-1;margin-top:8px;color:#f4ebe5}
 @media(min-width:900px){.nabor-in{grid-template-columns:310px 310px 1fr;gap:20px;align-items:center}.nabor .spisok{grid-column:auto;margin:0 0 0 8px;font-size:15.5px}}
+
+/* 27.12 обучение: мягкие акценты и маркер в первом текстовом блоке (выбор Нади: вариант 2) */
+.ob-v2 p{font-size:16.5px;line-height:1.62;color:#332b28}
+.ob-v2 p+p{margin-top:14px}
+.ob-v2 .lead-q{font-size:17.5px;line-height:1.55;color:var(--ink)}
+.ob-v2 .hi{color:var(--rose-d);font-weight:500}
+.ob-v2 .mk{background:linear-gradient(transparent 58%,rgba(231,207,203,.85) 58%,rgba(231,207,203,.85) 95%,transparent 95%);padding:0 2px;font-weight:500;color:var(--ink)}
+.ob-v2 .mk-g{background:linear-gradient(transparent 58%,rgba(201,164,106,.30) 58%,rgba(201,164,106,.30) 95%,transparent 95%);padding:0 2px;font-weight:500;color:var(--ink)}
+.ob-v2 .task{border-left:3px solid var(--rose);padding-left:14px;margin-top:16px}
+.ob-v2 .step-line{display:block;margin-top:8px;color:var(--gold);font-weight:500}
